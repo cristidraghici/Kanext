@@ -4,6 +4,6 @@
   "description": "Kanext Plugin for Kanboard",
   "private": true,
   "devDependencies": {
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.1"
   }
 }
